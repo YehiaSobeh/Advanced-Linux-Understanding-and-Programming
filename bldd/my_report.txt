@@ -1,0 +1,2239 @@
+Report on dynamic used libraries by ELF executables
+============================================================
+
+---------- x86_64 ---------------------------------------
+libc.so.6 (1638 execs)
+-> /usr/bin/ppmtoeyuv
+-> /usr/bin/libwacom-list-local-devices
+-> /usr/bin/zstd
+-> /usr/bin/dir
+-> /usr/bin/pdfunite
+-> ... and 1633 more
+
+libnetpbm.so.10 (221 execs)
+-> /usr/bin/ppmtoeyuv
+-> /usr/bin/pbmupc
+-> /usr/bin/ppmmake
+-> /usr/bin/pamfile
+-> /usr/bin/sldtoppm
+-> ... and 216 more
+
+libglib-2.0.so.0 (172 execs)
+-> /usr/bin/libwacom-list-local-devices
+-> /usr/bin/speech-dispatcher
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gcr-viewer
+-> /usr/bin/pkexec
+-> ... and 167 more
+
+libstdc++.so.6 (149 execs)
+-> /usr/bin/pdfunite
+-> /usr/bin/pdftoppm
+-> /usr/bin/qtattributionsscanner
+-> /usr/bin/grotty
+-> /usr/bin/pdftocairo
+-> ... and 144 more
+
+libgobject-2.0.so.0 (147 execs)
+-> /usr/bin/libwacom-list-local-devices
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gcr-viewer
+-> /usr/bin/pkexec
+-> /usr/bin/dconf
+-> ... and 142 more
+
+libm.so.6 (139 execs)
+-> /usr/bin/pdftoppm
+-> /usr/bin/mksquashfs
+-> /usr/bin/pdftocairo
+-> /usr/bin/foomatic-rip
+-> /usr/bin/invproj
+-> ... and 134 more
+
+libgcc_s.so.1 (138 execs)
+-> /usr/bin/qtattributionsscanner
+-> /usr/bin/grotty
+-> /usr/bin/qlalr
+-> /usr/bin/invproj
+-> /usr/bin/apt-extracttemplates
+-> ... and 133 more
+
+libgio-2.0.so.0 (115 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gcr-viewer
+-> /usr/bin/dconf
+-> /usr/bin/gstreamer-codec-install
+-> /usr/bin/gnome-calendar
+-> ... and 110 more
+
+libz.so.1 (100 execs)
+-> /usr/bin/zstd
+-> /usr/bin/mksquashfs
+-> /usr/bin/man-recode
+-> /usr/bin/x86_64-linux-gnu-gcov
+-> /usr/bin/git-shell
+-> ... and 95 more
+
+libX11.so.6 (92 execs)
+-> /usr/bin/xlsfonts
+-> /usr/bin/xdpyinfo
+-> /usr/bin/xbrlapi
+-> /usr/bin/WinList
+-> /usr/bin/rhythmbox
+-> ... and 87 more
+
+ld-linux-x86-64.so.2 (53 execs)
+-> /usr/bin/g++
+-> /usr/bin/x86_64-linux-gnu-gcov
+-> /usr/bin/gcov-11
+-> /usr/bin/cpp-11
+-> /usr/bin/x86_64-linux-gnu-gcov-dump
+-> ... and 48 more
+
+libselinux.so.1 (51 execs)
+-> /usr/bin/dir
+-> /usr/bin/systemd
+-> /usr/bin/nsenter
+-> /usr/bin/gpasswd
+-> /usr/bin/bwrap
+-> ... and 46 more
+
+libgtk-3.so.0 (48 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gcr-viewer
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-power-statistics
+-> /usr/bin/rhythmbox
+-> ... and 43 more
+
+libtinfo.so.6 (47 execs)
+-> /usr/bin/bash
+-> /usr/bin/more
+-> /usr/bin/reset
+-> /usr/bin/aspell
+-> /usr/bin/clear_console
+-> ... and 42 more
+
+libopen-pal.so.40 (42 execs)
+-> /usr/bin/mpic++
+-> /usr/bin/mpif77.openmpi
+-> /usr/bin/oshrun
+-> /usr/bin/shmemcc
+-> /usr/bin/shmemrun
+-> ... and 37 more
+
+libgdk-3.so.0 (36 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-power-statistics
+-> /usr/bin/seahorse
+-> /usr/bin/gtk-encode-symbolic-svg
+-> ... and 31 more
+
+libsystemd-shared-249.so (34 execs)
+-> /usr/bin/systemd-sysext
+-> /usr/bin/systemd-notify
+-> /usr/bin/systemd
+-> /usr/bin/resolvectl
+-> /usr/bin/systemd-path
+-> ... and 29 more
+
+libMagickCore-6.Q16.so.6 (33 execs)
+-> /usr/bin/mogrify-im6.q16
+-> /usr/bin/convert-im6
+-> /usr/bin/compare-im6.q16
+-> /usr/bin/mogrify-im6
+-> /usr/bin/import
+-> ... and 28 more
+
+libMagickWand-6.Q16.so.6 (33 execs)
+-> /usr/bin/mogrify-im6.q16
+-> /usr/bin/convert-im6
+-> /usr/bin/compare-im6.q16
+-> /usr/bin/mogrify-im6
+-> /usr/bin/import
+-> ... and 28 more
+
+libcgraph.so.6 (33 execs)
+-> /usr/bin/gvmap
+-> /usr/bin/nop
+-> /usr/bin/sccmap
+-> /usr/bin/dijkstra
+-> /usr/bin/gc
+-> ... and 28 more
+
+libjli.so (33 execs)
+-> /usr/bin/jarsigner
+-> /usr/bin/jfr
+-> /usr/bin/jstatd
+-> /usr/bin/jimage
+-> /usr/bin/jlink
+-> ... and 28 more
+
+libXt.so.6 (30 execs)
+-> /usr/bin/xclock
+-> /usr/bin/xman
+-> /usr/bin/xvidtune
+-> /usr/bin/xmessage
+-> /usr/bin/listres
+-> ... and 25 more
+
+liblzma.so.5 (29 execs)
+-> /usr/bin/zstd
+-> /usr/bin/mksquashfs
+-> /usr/bin/grub-mknetdir
+-> /usr/bin/unsquashfs
+-> /usr/bin/grub-editenv
+-> ... and 24 more
+
+libbfd-2.38-system.so (28 execs)
+-> /usr/bin/x86_64-linux-gnu-objcopy
+-> /usr/bin/x86_64-linux-gnu-ar
+-> /usr/bin/x86_64-linux-gnu-strip
+-> /usr/bin/x86_64-linux-gnu-objdump
+-> /usr/bin/ar
+-> ... and 23 more
+
+libgdk_pixbuf-2.0.so.0 (28 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/seahorse
+-> /usr/bin/gtk-encode-symbolic-svg
+-> /usr/bin/gnome-control-center
+-> /usr/bin/evince-thumbnailer
+-> ... and 23 more
+
+libcrypto.so.3 (28 execs)
+-> /usr/bin/ssh-add
+-> /usr/bin/tcpdump
+-> /usr/bin/sbvarsign
+-> /usr/bin/sftp
+-> /usr/bin/scp
+-> ... and 23 more
+
+libXaw.so.7 (26 execs)
+-> /usr/bin/xclock
+-> /usr/bin/xman
+-> /usr/bin/xvidtune
+-> /usr/bin/xmessage
+-> /usr/bin/listres
+-> ... and 21 more
+
+libcairo.so.2 (23 execs)
+-> /usr/bin/pdftocairo
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-power-statistics
+-> /usr/bin/gnome-control-center
+-> ... and 18 more
+
+libpango-1.0.so.0 (22 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-power-statistics
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-logs
+-> ... and 17 more
+
+libXmu.so.6 (22 execs)
+-> /usr/bin/xclock
+-> /usr/bin/xvidtune
+-> /usr/bin/listres
+-> /usr/bin/xstdcmap
+-> /usr/bin/bmtoa
+-> ... and 17 more
+
+libgcrypt.so.20 (20 execs)
+-> /usr/bin/gpgsm
+-> /usr/bin/gpgcompose
+-> /usr/bin/gpgtar
+-> /usr/bin/Xwayland
+-> /usr/bin/resolvectl
+-> ... and 15 more
+
+libjbig.so.0 (20 execs)
+-> /usr/bin/foo2ddst
+-> /usr/bin/foo2hp
+-> /usr/bin/foo2hbpl2
+-> /usr/bin/foo2hiperc
+-> /usr/bin/foo2lava
+-> ... and 15 more
+
+libasound.so.2 (20 execs)
+-> /usr/bin/aplaymidi
+-> /usr/bin/aconnect
+-> /usr/bin/arecordmidi
+-> /usr/bin/alsamixer
+-> /usr/bin/alsaucm
+-> ... and 15 more
+
+libpipewire-0.3.so.0 (19 execs)
+-> /usr/bin/pw-dump
+-> /usr/bin/pipewire
+-> /usr/bin/pw-profiler
+-> /usr/bin/pw-play
+-> /usr/bin/pw-record
+-> ... and 14 more
+
+libhandy-1.so.0 (19 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gnome-calendar
+-> /usr/bin/seahorse
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-logs
+-> ... and 14 more
+
+libcups.so.2 (18 execs)
+-> /usr/bin/driverless
+-> /usr/bin/foomatic-rip
+-> /usr/bin/ippfind
+-> /usr/bin/ppdc
+-> /usr/bin/gnome-control-center
+-> ... and 13 more
+
+libAfterBase.so.0 (18 execs)
+-> /usr/bin/ASFileBrowser
+-> /usr/bin/WinList
+-> /usr/bin/GWCommand
+-> /usr/bin/Arrange
+-> /usr/bin/Wharf
+-> ... and 13 more
+
+libdevmapper.so.1.02.1 (17 execs)
+-> /usr/bin/grub-mkpasswd-pbkdf2
+-> /usr/bin/grub-mknetdir
+-> /usr/bin/grub-mkrelpath
+-> /usr/bin/grub-mklayout
+-> /usr/bin/grub-render-label
+-> ... and 12 more
+
+libgpg-error.so.0 (17 execs)
+-> /usr/bin/gpgsm
+-> /usr/bin/gpgcompose
+-> /usr/bin/gpgtar
+-> /usr/bin/pinentry
+-> /usr/bin/pinentry-x11
+-> ... and 12 more
+
+libXext.so.6 (17 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/Wharf
+-> /usr/bin/x-window-manager
+-> /usr/bin/gnome-screenshot
+-> /usr/bin/intel-virtual-output
+-> ... and 12 more
+
+libicuuc.so.70 (17 execs)
+-> /usr/bin/xbrlapi
+-> /usr/bin/brltty-trtxt
+-> /usr/bin/genbrk
+-> /usr/bin/gencfu
+-> /usr/bin/genrb
+-> ... and 12 more
+
+libntfs-3g.so.89 (17 execs)
+-> /usr/bin/ntfsinfo
+-> /usr/bin/ntfs-3g
+-> /usr/bin/ntfssecaudit
+-> /usr/bin/lowntfs-3g
+-> /usr/bin/ntfsusermap
+-> ... and 12 more
+
+libAfterStep.so.1 (17 execs)
+-> /usr/bin/ASFileBrowser
+-> /usr/bin/WinList
+-> /usr/bin/GWCommand
+-> /usr/bin/Arrange
+-> /usr/bin/Wharf
+-> ... and 12 more
+
+libgmodule-2.0.so.0 (16 execs)
+-> /usr/bin/speech-dispatcher
+-> /usr/bin/gapplication
+-> /usr/bin/gnome-help
+-> /usr/bin/nautilus
+-> /usr/bin/remmina
+-> ... and 11 more
+
+libacl.so.1 (16 execs)
+-> /usr/bin/install
+-> /usr/bin/sed
+-> /usr/bin/rsync
+-> /usr/bin/tar
+-> /usr/bin/vim.tiny
+-> ... and 11 more
+
+libsystemd.so.0 (15 execs)
+-> /usr/bin/speech-dispatcher
+-> /usr/bin/gnome-logs
+-> /usr/bin/inputattach
+-> /usr/bin/pipewire-media-session
+-> /usr/bin/dbus-daemon
+-> ... and 10 more
+
+libaudit.so.1 (15 execs)
+-> /usr/bin/sg
+-> /usr/bin/lastlog
+-> /usr/bin/systemd
+-> /usr/bin/gpasswd
+-> /usr/bin/systemd-analyze
+-> ... and 10 more
+
+libOpenNI.so.0 (15 execs)
+-> /usr/bin/Sample-NiUserTracker
+-> /usr/bin/Sample-NiSimpleSkeleton
+-> /usr/bin/Sample-NiSimpleViewer
+-> /usr/bin/Sample-NiHandTracker
+-> /usr/bin/Sample-NiCRead
+-> ... and 10 more
+
+libprocps.so.8 (15 execs)
+-> /usr/bin/pmap
+-> /usr/bin/uptime
+-> /usr/bin/pkill
+-> /usr/bin/tload
+-> /usr/bin/w
+-> ... and 10 more
+
+libexpat.so.1 (15 execs)
+-> /usr/bin/python3.11
+-> /usr/bin/dot2gxl
+-> /usr/bin/ctest
+-> /usr/bin/python3.10
+-> /usr/bin/gxl2dot
+-> ... and 10 more
+
+libopen-rte.so.40 (15 execs)
+-> /usr/bin/oshrun
+-> /usr/bin/shmemrun
+-> /usr/bin/orterun
+-> /usr/bin/orte-clean
+-> /usr/bin/ompi_info
+-> ... and 10 more
+
+libsndfile.so.1 (14 execs)
+-> /usr/bin/speech-dispatcher
+-> /usr/bin/paplay
+-> /usr/bin/pacat
+-> /usr/bin/pw-play
+-> /usr/bin/parec
+-> ... and 9 more
+
+libdbus-1.so.3 (14 execs)
+-> /usr/bin/dbus-uuidgen
+-> /usr/bin/dbus-monitor
+-> /usr/bin/x-window-manager
+-> /usr/bin/pipewire-media-session
+-> /usr/bin/dbus-daemon
+-> ... and 9 more
+
+libpangocairo-1.0.so.0 (14 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-power-statistics
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-help
+-> ... and 9 more
+
+libAfterImage.so.0 (14 execs)
+-> /usr/bin/ASFileBrowser
+-> /usr/bin/WinList
+-> /usr/bin/Wharf
+-> /usr/bin/x-window-manager
+-> /usr/bin/WinTabs
+-> ... and 9 more
+
+libncursesw.so.6 (14 execs)
+-> /usr/bin/aspell
+-> /usr/bin/pinentry
+-> /usr/bin/pinentry-x11
+-> /usr/bin/alsamixer
+-> /usr/bin/pinentry-curses
+-> ... and 9 more
+
+libsmartcols.so.1 (14 execs)
+-> /usr/bin/lslocks
+-> /usr/bin/column
+-> /usr/bin/prlimit
+-> /usr/bin/lscpu
+-> /usr/bin/uuidparse
+-> ... and 9 more
+
+libbz2.so.1.0 (14 execs)
+-> /usr/bin/gnome-help
+-> /usr/bin/gpgsplit
+-> /usr/bin/zipinfo
+-> /usr/bin/genisoimage
+-> /usr/bin/mkisofs
+-> ... and 9 more
+
+libpoppler.so.118 (13 execs)
+-> /usr/bin/pdfunite
+-> /usr/bin/pdftoppm
+-> /usr/bin/pdftocairo
+-> /usr/bin/pdftohtml
+-> /usr/bin/pdfinfo
+-> ... and 8 more
+
+libavahi-client.so.3 (13 execs)
+-> /usr/bin/avahi-browse-domains
+-> /usr/bin/avahi-publish
+-> /usr/bin/ippfind
+-> /usr/bin/seahorse
+-> /usr/bin/avahi-resolve-address
+-> ... and 8 more
+
+libavahi-common.so.3 (13 execs)
+-> /usr/bin/avahi-browse-domains
+-> /usr/bin/avahi-publish
+-> /usr/bin/ippfind
+-> /usr/bin/seahorse
+-> /usr/bin/avahi-resolve-address
+-> ... and 8 more
+
+libfontconfig.so.1 (13 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/fc-scan
+-> /usr/bin/gnome-control-center
+-> /usr/bin/fc-cache
+-> /usr/bin/fc-list
+-> ... and 8 more
+
+libreadline.so.8 (13 execs)
+-> /usr/bin/gpgsm
+-> /usr/bin/gpgcompose
+-> /usr/bin/gatttool
+-> /usr/bin/bc
+-> /usr/bin/nmcli
+-> ... and 8 more
+
+libAfterConf.so.1 (13 execs)
+-> /usr/bin/WinList
+-> /usr/bin/GWCommand
+-> /usr/bin/Arrange
+-> /usr/bin/Wharf
+-> /usr/bin/x-window-manager
+-> ... and 8 more
+
+libxml2.so.2 (13 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/shiboken2
+-> /usr/bin/gnome-help
+-> /usr/bin/xmllint
+-> /usr/bin/update-mime-database
+-> ... and 8 more
+
+liblcms2.so.2 (12 execs)
+-> /usr/bin/pdftoppm
+-> /usr/bin/pdftocairo
+-> /usr/bin/foo2zjs-icc2ps
+-> /usr/bin/cd-fix-profile
+-> /usr/bin/pdftops
+-> ... and 7 more
+
+libmount.so.1 (12 execs)
+-> /usr/bin/mountpoint
+-> /usr/bin/systemd
+-> /usr/bin/lslocks
+-> /usr/bin/eject
+-> /usr/bin/systemd-mount
+-> ... and 7 more
+
+libcap.so.2 (12 execs)
+-> /usr/bin/bwrap
+-> /usr/bin/ss
+-> /usr/bin/ip
+-> /usr/bin/ping
+-> /usr/bin/ping6
+-> ... and 7 more
+
+libzstd.so.1 (11 execs)
+-> /usr/bin/mksquashfs
+-> /usr/bin/unsquashfs
+-> /usr/bin/sqfstar
+-> /usr/bin/lto-dump-11
+-> /usr/bin/rsync
+-> ... and 6 more
+
+libassuan.so.0 (11 execs)
+-> /usr/bin/gpgsm
+-> /usr/bin/gpgcompose
+-> /usr/bin/pinentry
+-> /usr/bin/pinentry-x11
+-> /usr/bin/dirmngr
+-> ... and 6 more
+
+libgts-0.7.so.5 (11 execs)
+-> /usr/bin/gvmap
+-> /usr/bin/gts2oogl
+-> /usr/bin/delaunay
+-> /usr/bin/transform
+-> /usr/bin/gts2stl
+-> ... and 6 more
+
+libgstreamer-1.0.so.0 (11 execs)
+-> /usr/bin/gstreamer-codec-install
+-> /usr/bin/gst-inspect-1.0
+-> /usr/bin/cheese
+-> /usr/bin/gst-device-monitor-1.0
+-> /usr/bin/shotwell
+-> ... and 6 more
+
+libpulse.so.0 (11 execs)
+-> /usr/bin/paplay
+-> /usr/bin/gnome-control-center
+-> /usr/bin/pacat
+-> /usr/bin/parec
+-> /usr/bin/pactl
+-> ... and 6 more
+
+liblz4.so.1 (10 execs)
+-> /usr/bin/zstd
+-> /usr/bin/mksquashfs
+-> /usr/bin/unsquashfs
+-> /usr/bin/zstdcat
+-> /usr/bin/sqfstar
+-> ... and 5 more
+
+libpulsecommon-15.99.so (10 execs)
+-> /usr/bin/paplay
+-> /usr/bin/pacat
+-> /usr/bin/parec
+-> /usr/bin/pactl
+-> /usr/bin/pacmd
+-> ... and 5 more
+
+libxkbfile.so.1 (10 execs)
+-> /usr/bin/xclock
+-> /usr/bin/xkbprint
+-> /usr/bin/oclock
+-> /usr/bin/xwd
+-> /usr/bin/xcutsel
+-> ... and 5 more
+
+libatk-1.0.so.0 (10 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-help
+-> /usr/bin/nautilus
+-> /usr/bin/nm-applet
+-> /usr/bin/gnome-calculator
+-> ... and 5 more
+
+libicutu.so.70 (10 execs)
+-> /usr/bin/genbrk
+-> /usr/bin/gencfu
+-> /usr/bin/genrb
+-> /usr/bin/gencnval
+-> /usr/bin/makeconv
+-> ... and 5 more
+
+libgvc.so.6 (10 execs)
+-> /usr/bin/twopi
+-> /usr/bin/fdp
+-> /usr/bin/neato
+-> /usr/bin/sfdp
+-> /usr/bin/dot
+-> ... and 5 more
+
+libproj.so.22 (9 execs)
+-> /usr/bin/invproj
+-> /usr/bin/geod
+-> /usr/bin/gie
+-> /usr/bin/invgeod
+-> /usr/bin/projsync
+-> ... and 4 more
+
+libapt-private.so.0.0 (9 execs)
+-> /usr/bin/apt-extracttemplates
+-> /usr/bin/apt
+-> /usr/bin/apt-cdrom
+-> /usr/bin/apt-ftparchive
+-> /usr/bin/apt-config
+-> ... and 4 more
+
+libapt-pkg.so.6.0 (9 execs)
+-> /usr/bin/apt-extracttemplates
+-> /usr/bin/apt
+-> /usr/bin/apt-cdrom
+-> /usr/bin/apt-ftparchive
+-> /usr/bin/apt-config
+-> ... and 4 more
+
+libsecret-1.so.0 (9 execs)
+-> /usr/bin/seahorse
+-> /usr/bin/gnome-control-center
+-> /usr/bin/pinentry
+-> /usr/bin/pinentry-x11
+-> /usr/bin/nm-applet
+-> ... and 4 more
+
+libevent_core-2.1.so.7 (9 execs)
+-> /usr/bin/oshrun
+-> /usr/bin/shmemrun
+-> /usr/bin/orterun
+-> /usr/bin/mpiexec.openmpi
+-> /usr/bin/mpiexec
+-> ... and 4 more
+
+libnm.so.0 (9 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/nmtui-connect
+-> /usr/bin/nm-applet
+-> /usr/bin/nmtui-edit
+-> /usr/bin/nmcli
+-> ... and 4 more
+
+libcdt.so.5 (9 execs)
+-> /usr/bin/dijkstra
+-> /usr/bin/dot2gxl
+-> /usr/bin/gml2gv
+-> /usr/bin/gxl2dot
+-> /usr/bin/graphml2gv
+-> ... and 4 more
+
+libman-2.10.2.so (8 execs)
+-> /usr/bin/man-recode
+-> /usr/bin/apropos
+-> /usr/bin/manpath
+-> /usr/bin/mandb
+-> /usr/bin/catman
+-> ... and 3 more
+
+libXrender.so.1 (8 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/xclock
+-> /usr/bin/intel-virtual-output
+-> /usr/bin/rendercheck
+-> /usr/bin/x11perf
+-> ... and 3 more
+
+libpam.so.0 (8 execs)
+-> /usr/bin/pkexec
+-> /usr/bin/systemd
+-> /usr/bin/systemd-analyze
+-> /usr/bin/passwd
+-> /usr/bin/chsh
+-> ... and 3 more
+
+libpolkit-gobject-1.so.0 (8 execs)
+-> /usr/bin/pkexec
+-> /usr/bin/gnome-control-center
+-> /usr/bin/pkaction
+-> /usr/bin/whoopsie-preferences
+-> /usr/bin/pkttyagent
+-> ... and 3 more
+
+libgcr-base-3.so.1 (8 execs)
+-> /usr/bin/gnome-keyring
+-> /usr/bin/seahorse
+-> /usr/bin/gnome-control-center
+-> /usr/bin/pinentry
+-> /usr/bin/gnome-keyring-daemon
+-> ... and 3 more
+
+libGL.so.1 (8 execs)
+-> /usr/bin/Sample-NiUserTracker
+-> /usr/bin/Xwayland
+-> /usr/bin/Sample-NiSimpleViewer
+-> /usr/bin/Sample-NiHandTracker
+-> /usr/bin/Xephyr
+-> ... and 3 more
+
+libjson-glib-1.0.so.0 (8 execs)
+-> /usr/bin/fwupdtool
+-> /usr/bin/file-roller
+-> /usr/bin/gnome-todo
+-> /usr/bin/update-notifier
+-> /usr/bin/remmina
+-> ... and 3 more
+
+libsqlite3.so.0 (8 execs)
+-> /usr/bin/fwupdtool
+-> /usr/bin/gnome-help
+-> /usr/bin/shotwell
+-> /usr/bin/tracker3
+-> /usr/bin/fwupdmgr
+-> ... and 3 more
+
+libXmuu.so.1 (8 execs)
+-> /usr/bin/xhost
+-> /usr/bin/xkill
+-> /usr/bin/x11perf
+-> /usr/bin/xauth
+-> /usr/bin/xsetroot
+-> ... and 3 more
+
+libjpeg.so.8 (8 execs)
+-> /usr/bin/jpegtopnm
+-> /usr/bin/pnmtojpeg
+-> /usr/bin/scanimage
+-> /usr/bin/jpgicc
+-> /usr/bin/gtk4-encode-symbolic-svg
+-> ... and 3 more
+
+libfreetype.so.6 (7 execs)
+-> /usr/bin/pdftocairo
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/fonttosfnt
+-> /usr/bin/gnome-thumbnail-font
+-> /usr/bin/grub-mkfont
+-> ... and 2 more
+
+libpipeline.so.1 (7 execs)
+-> /usr/bin/man-recode
+-> /usr/bin/apropos
+-> /usr/bin/mandb
+-> /usr/bin/catman
+-> /usr/bin/whatis
+-> ... and 2 more
+
+libXi.so.6 (7 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/gnome-control-center
+-> /usr/bin/xinput
+-> /usr/bin/xsetwacom
+-> /usr/bin/xsetpointer
+-> ... and 2 more
+
+libsoup-2.4.so.1 (7 execs)
+-> /usr/bin/gnome-calendar
+-> /usr/bin/seahorse
+-> /usr/bin/gnome-help
+-> /usr/bin/remmina
+-> /usr/bin/gnome-calculator
+-> ... and 2 more
+
+libbsd.so.0 (7 execs)
+-> /usr/bin/ss
+-> /usr/bin/nc.openbsd
+-> /usr/bin/ip
+-> /usr/bin/Xephyr
+-> /usr/bin/nstat
+-> ... and 2 more
+
+libXrandr.so.2 (7 execs)
+-> /usr/bin/intel-virtual-output
+-> /usr/bin/xinput
+-> /usr/bin/xsetwacom
+-> /usr/bin/spice-vdagent
+-> /usr/bin/xev
+-> ... and 2 more
+
+libidn2.so.0 (7 execs)
+-> /usr/bin/nslookup
+-> /usr/bin/ping
+-> /usr/bin/ping6
+-> /usr/bin/dig
+-> /usr/bin/host
+-> ... and 2 more
+
+libudev.so.1 (7 execs)
+-> /usr/bin/lsusb
+-> /usr/bin/hcitool
+-> /usr/bin/Xephyr
+-> /usr/bin/findmnt
+-> /usr/bin/isdv4-serial-inputattach
+-> ... and 2 more
+
+libgudev-1.0.so.0 (6 execs)
+-> /usr/bin/libwacom-list-local-devices
+-> /usr/bin/gnome-control-center
+-> /usr/bin/fwupdtool
+-> /usr/bin/mmcli
+-> /usr/bin/update-notifier
+-> ... and 1 more
+
+libgdbm.so.6 (6 execs)
+-> /usr/bin/avahi-browse-domains
+-> /usr/bin/apropos
+-> /usr/bin/mandb
+-> /usr/bin/catman
+-> /usr/bin/avahi-browse
+-> ... and 1 more
+
+libefivar.so.1 (6 execs)
+-> /usr/bin/grub-mknetdir
+-> /usr/bin/efibootdump
+-> /usr/bin/efibootmgr
+-> /usr/bin/mokutil
+-> /usr/bin/grub-mkrescue
+-> ... and 1 more
+
+libefiboot.so.1 (6 execs)
+-> /usr/bin/grub-mknetdir
+-> /usr/bin/efibootdump
+-> /usr/bin/efibootmgr
+-> /usr/bin/grub-mkrescue
+-> /usr/bin/grub-mkstandalone
+-> ... and 1 more
+
+libuuid.so.1 (6 execs)
+-> /usr/bin/sbsiglist
+-> /usr/bin/sbvarsign
+-> /usr/bin/uuidgen
+-> /usr/bin/uuidparse
+-> /usr/bin/gnome-terminal.real
+-> ... and 1 more
+
+libisc-9.18.30-0ubuntu0.22.04.2-Ubuntu.so (6 execs)
+-> /usr/bin/nsupdate
+-> /usr/bin/nslookup
+-> /usr/bin/dig
+-> /usr/bin/host
+-> /usr/bin/mdig
+-> ... and 1 more
+
+libdns-9.18.30-0ubuntu0.22.04.2-Ubuntu.so (6 execs)
+-> /usr/bin/nsupdate
+-> /usr/bin/nslookup
+-> /usr/bin/dig
+-> /usr/bin/host
+-> /usr/bin/mdig
+-> ... and 1 more
+
+libxcb.so.1 (6 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/xlsclients
+-> /usr/bin/Xephyr
+-> /usr/bin/xwininfo
+-> /usr/bin/xlsatoms
+-> ... and 1 more
+
+libXinerama.so.1 (6 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/intel-virtual-output
+-> /usr/bin/xinput
+-> /usr/bin/xsetwacom
+-> /usr/bin/spice-vdagent
+-> ... and 1 more
+
+libcrypt.so.1 (6 execs)
+-> /usr/bin/sg
+-> /usr/bin/perl
+-> /usr/bin/gpasswd
+-> /usr/bin/perl5.34.0
+-> /usr/bin/mokutil
+-> ... and 1 more
+
+libpcre2-8.so.0 (6 execs)
+-> /usr/bin/git-shell
+-> /usr/bin/git
+-> /usr/bin/git-receive-pack
+-> /usr/bin/wget
+-> /usr/bin/git-upload-pack
+-> ... and 1 more
+
+libctf.so.0 (6 execs)
+-> /usr/bin/x86_64-linux-gnu-objdump
+-> /usr/bin/objdump
+-> /usr/bin/ld
+-> /usr/bin/x86_64-linux-gnu-ld
+-> /usr/bin/x86_64-linux-gnu-ld.bfd
+-> ... and 1 more
+
+libcolord.so.2 (6 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/cd-fix-profile
+-> /usr/bin/simple-scan
+-> /usr/bin/cd-iccdump
+-> /usr/bin/cd-it8
+-> ... and 1 more
+
+libopencv_core.so.4.5d (6 execs)
+-> /usr/bin/opencv_model_diagnostics
+-> /usr/bin/opencv_waldboost_detector
+-> /usr/bin/opencv_interactive-calibration
+-> /usr/bin/opencv_version
+-> /usr/bin/opencv_annotation
+-> ... and 1 more
+
+libfwupd.so.2 (6 execs)
+-> /usr/bin/fwupdtool
+-> /usr/bin/dfu-tool
+-> /usr/bin/dbxtool
+-> /usr/bin/fwupdmgr
+-> /usr/bin/fwupdagent
+-> ... and 1 more
+
+libfwupdplugin.so.5 (6 execs)
+-> /usr/bin/fwupdtool
+-> /usr/bin/dfu-tool
+-> /usr/bin/dbxtool
+-> /usr/bin/fwupdmgr
+-> /usr/bin/fwupdagent
+-> ... and 1 more
+
+libcairo-gobject.so.2 (6 execs)
+-> /usr/bin/gnome-help
+-> /usr/bin/nautilus
+-> /usr/bin/shotwell
+-> /usr/bin/yelp
+-> /usr/bin/evince
+-> ... and 1 more
+
+libpng16.so.16 (6 execs)
+-> /usr/bin/xcursorgen
+-> /usr/bin/pngfix
+-> /usr/bin/scanimage
+-> /usr/bin/gtk4-encode-symbolic-svg
+-> /usr/bin/pnmtopng
+-> ... and 1 more
+
+liblzo2.so.2 (5 execs)
+-> /usr/bin/mksquashfs
+-> /usr/bin/unsquashfs
+-> /usr/bin/sqfstar
+-> /usr/bin/snapfuse
+-> /usr/bin/sqfscat
+
+libgmp.so.10 (5 execs)
+-> /usr/bin/factor
+-> /usr/bin/lto-dump-11
+-> /usr/bin/expr
+-> /usr/bin/gdb
+-> /usr/bin/x86_64-linux-gnu-lto-dump-11
+
+libcurl-gnutls.so.4 (5 execs)
+-> /usr/bin/kerneloops-submit
+-> /usr/bin/fwupdtool
+-> /usr/bin/fwupdmgr
+-> /usr/bin/fwupdagent
+-> /usr/bin/whoopsie
+
+libisccfg-9.18.30-0ubuntu0.22.04.2-Ubuntu.so (5 execs)
+-> /usr/bin/nsupdate
+-> /usr/bin/nslookup
+-> /usr/bin/dig
+-> /usr/bin/host
+-> /usr/bin/delv
+
+libirs-9.18.30-0ubuntu0.22.04.2-Ubuntu.so (5 execs)
+-> /usr/bin/nsupdate
+-> /usr/bin/nslookup
+-> /usr/bin/dig
+-> /usr/bin/host
+-> /usr/bin/delv
+
+libbind9-9.18.30-0ubuntu0.22.04.2-Ubuntu.so (5 execs)
+-> /usr/bin/nsupdate
+-> /usr/bin/nslookup
+-> /usr/bin/dig
+-> /usr/bin/host
+-> /usr/bin/mdig
+
+libedit.so.2 (5 execs)
+-> /usr/bin/nsupdate
+-> /usr/bin/sftp
+-> /usr/bin/ftp
+-> /usr/bin/nslookup
+-> /usr/bin/tnftp
+
+libgnome-desktop-3.so.19 (5 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gnome-control-center
+-> /usr/bin/nautilus
+-> /usr/bin/cheese
+-> /usr/bin/evince
+
+libpackagekit-glib2.so.18 (5 execs)
+-> /usr/bin/gstreamer-codec-install
+-> /usr/bin/pkmon
+-> /usr/bin/simple-scan
+-> /usr/bin/pkcon
+-> /usr/bin/deja-dup
+
+libglut.so.3 (5 execs)
+-> /usr/bin/Sample-NiUserTracker
+-> /usr/bin/Sample-NiSimpleViewer
+-> /usr/bin/Sample-NiHandTracker
+-> /usr/bin/NiViewer
+-> /usr/bin/Sample-NiUserSelection
+
+libtiff.so.5 (5 execs)
+-> /usr/bin/pnmtotiff
+-> /usr/bin/tificc
+-> /usr/bin/pnmtotiffcmyk
+-> /usr/bin/tifftopnm
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libnotify.so.4 (5 execs)
+-> /usr/bin/file-roller
+-> /usr/bin/nm-applet
+-> /usr/bin/update-notifier
+-> /usr/bin/zenity
+-> /usr/bin/notify-send
+
+libcurl.so.4 (5 execs)
+-> /usr/bin/ctest
+-> /usr/bin/transmission-gtk
+-> /usr/bin/cpack
+-> /usr/bin/curl
+-> /usr/bin/cmake
+
+libnewt.so.0.52 (5 execs)
+-> /usr/bin/nmtui-connect
+-> /usr/bin/whiptail
+-> /usr/bin/nmtui-edit
+-> /usr/bin/nmtui
+-> /usr/bin/nmtui-hostname
+
+libssl.so.3 (5 execs)
+-> /usr/bin/ftp
+-> /usr/bin/transmission-gtk
+-> /usr/bin/wget
+-> /usr/bin/openssl
+-> /usr/bin/tnftp
+
+libXcursor.so.1 (5 execs)
+-> /usr/bin/intel-virtual-output
+-> /usr/bin/mousetweaks
+-> /usr/bin/xcursorgen
+-> /usr/bin/xsetroot
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libmandb-2.10.2.so (5 execs)
+-> /usr/bin/apropos
+-> /usr/bin/mandb
+-> /usr/bin/catman
+-> /usr/bin/whatis
+-> /usr/bin/man
+
+libmpfr.so.6 (5 execs)
+-> /usr/bin/lto-dump-11
+-> /usr/bin/gnome-calculator
+-> /usr/bin/gcalccmd
+-> /usr/bin/gdb
+-> /usr/bin/x86_64-linux-gnu-lto-dump-11
+
+libpam_misc.so.0 (5 execs)
+-> /usr/bin/passwd
+-> /usr/bin/chsh
+-> /usr/bin/login
+-> /usr/bin/chfn
+-> /usr/bin/su
+
+libblkid.so.1 (5 execs)
+-> /usr/bin/findmnt
+-> /usr/bin/partx
+-> /usr/bin/lsblk
+-> /usr/bin/systemctl
+-> /usr/bin/udevadm
+
+libtic.so.6 (5 execs)
+-> /usr/bin/infocmp
+-> /usr/bin/infotocap
+-> /usr/bin/captoinfo
+-> /usr/bin/toe
+-> /usr/bin/tic
+
+libharfbuzz.so.0 (4 execs)
+-> /usr/bin/gnome-font-viewer
+-> /usr/bin/gnome-help
+-> /usr/bin/yelp
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libXtst.so.6 (4 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/xbrlapi
+-> /usr/bin/intel-virtual-output
+-> /usr/bin/mousetweaks
+
+libpolkit-agent-1.so.0 (4 execs)
+-> /usr/bin/pkexec
+-> /usr/bin/pkttyagent
+-> /usr/bin/pkcheck
+-> /usr/bin/udisksctl
+
+libbrlapi.so.0.8 (4 execs)
+-> /usr/bin/xbrlapi
+-> /usr/bin/brltty-ttb
+-> /usr/bin/eutp
+-> /usr/bin/vstp
+
+libXfixes.so.3 (4 execs)
+-> /usr/bin/xbrlapi
+-> /usr/bin/intel-virtual-output
+-> /usr/bin/mousetweaks
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libASGTK.so.1 (4 execs)
+-> /usr/bin/ASFileBrowser
+-> /usr/bin/GWCommand
+-> /usr/bin/ASWallpaper
+-> /usr/bin/ASRun
+
+libgtk-x11-2.0.so.0 (4 execs)
+-> /usr/bin/ASFileBrowser
+-> /usr/bin/GWCommand
+-> /usr/bin/ASWallpaper
+-> /usr/bin/ASRun
+
+libkmod.so.2 (4 execs)
+-> /usr/bin/gpu-manager
+-> /usr/bin/systemd
+-> /usr/bin/lspci
+-> /usr/bin/udevadm
+
+libsudo_util.so.0 (4 execs)
+-> /usr/bin/cvtsudoers
+-> /usr/bin/sudoreplay
+-> /usr/bin/sudo
+-> /usr/bin/sudoedit
+
+libgck-1.so.0 (4 execs)
+-> /usr/bin/gnome-keyring
+-> /usr/bin/seahorse
+-> /usr/bin/gnome-keyring-daemon
+-> /usr/bin/gnome-keyring-3
+
+libopcodes-2.38-system.so (4 execs)
+-> /usr/bin/x86_64-linux-gnu-objdump
+-> /usr/bin/objdump
+-> /usr/bin/as
+-> /usr/bin/x86_64-linux-gnu-as
+
+libseccomp.so.2 (4 execs)
+-> /usr/bin/slirp4netns
+-> /usr/bin/systemd
+-> /usr/bin/runc
+-> /usr/bin/systemd-analyze
+
+libXft.so.2 (4 execs)
+-> /usr/bin/xclock
+-> /usr/bin/x11perf
+-> /usr/bin/xlogo
+-> /usr/bin/xfd
+
+libvtkWrappingTools-9.1.so.1 (4 execs)
+-> /usr/bin/vtkWrapPython-9.1
+-> /usr/bin/vtkWrapHierarchy-9.1
+-> /usr/bin/vtkParseJava-9.1
+-> /usr/bin/vtkWrapJava-9.1
+
+libudisks2.so.0 (4 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-disk-image-mounter
+-> /usr/bin/udisksctl
+-> /usr/bin/gnome-disks
+
+libgnutls.so.30 (4 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/dirmngr
+-> /usr/bin/airscan-discover
+-> /usr/bin/ntfsdecrypt
+
+libicui18n.so.70 (4 execs)
+-> /usr/bin/gencfu
+-> /usr/bin/genrb
+-> /usr/bin/tracker3
+-> /usr/bin/uconv
+
+libarchive.so.13 (4 execs)
+-> /usr/bin/file-roller
+-> /usr/bin/ctest
+-> /usr/bin/cpack
+-> /usr/bin/cmake
+
+libusb-1.0.so.0 (4 execs)
+-> /usr/bin/usbhid-dump
+-> /usr/bin/lsusb
+-> /usr/bin/ipod-read-sysinfo-extended
+-> /usr/bin/sane-find-scanner
+
+libayatana-appindicator3.so.1 (4 execs)
+-> /usr/bin/nm-applet
+-> /usr/bin/update-notifier
+-> /usr/bin/transmission-gtk
+-> /usr/bin/remmina
+
+libcanberra-gtk3.so.0 (4 execs)
+-> /usr/bin/cheese
+-> /usr/bin/canberra-gtk-play
+-> /usr/bin/gdm-screenshot
+-> /usr/bin/gnome-disks
+
+libtcl8.6.so (4 execs)
+-> /usr/bin/tclsh8.6
+-> /usr/bin/tclsh
+-> /usr/bin/wish
+-> /usr/bin/wish8.6
+
+libmpc.so.3 (4 execs)
+-> /usr/bin/lto-dump-11
+-> /usr/bin/gnome-calculator
+-> /usr/bin/gcalccmd
+-> /usr/bin/x86_64-linux-gnu-lto-dump-11
+
+libgssapi_krb5.so.2 (4 execs)
+-> /usr/bin/rlogin
+-> /usr/bin/ssh
+-> /usr/bin/rsh
+-> /usr/bin/slogin
+
+libopencv_imgproc.so.4.5d (4 execs)
+-> /usr/bin/opencv_waldboost_detector
+-> /usr/bin/opencv_interactive-calibration
+-> /usr/bin/opencv_annotation
+-> /usr/bin/opencv_visualisation
+
+libwacom.so.9 (3 execs)
+-> /usr/bin/libwacom-list-local-devices
+-> /usr/bin/gnome-control-center
+-> /usr/bin/libwacom-list-devices
+
+libksba.so.8 (3 execs)
+-> /usr/bin/gpgsm
+-> /usr/bin/dirmngr
+-> /usr/bin/kbxutil
+
+libX11-xcb.so.1 (3 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/Xephyr
+-> /usr/bin/pax11publish
+
+libXxf86vm.so.1 (3 execs)
+-> /usr/bin/xdpyinfo
+-> /usr/bin/xvidtune
+-> /usr/bin/xgamma
+
+liblab_gamut.so.1 (3 execs)
+-> /usr/bin/gvmap
+-> /usr/bin/cluster
+-> /usr/bin/edgepaint
+
+libupower-glib.so.3 (3 execs)
+-> /usr/bin/upower
+-> /usr/bin/gnome-power-statistics
+-> /usr/bin/gnome-control-center
+
+libpci.so.3 (3 execs)
+-> /usr/bin/gpu-manager
+-> /usr/bin/setpci
+-> /usr/bin/lspci
+
+libdrm.so.2 (3 execs)
+-> /usr/bin/gpu-manager
+-> /usr/bin/Xwayland
+-> /usr/bin/spice-vdagent
+
+libgoa-1.0.so.0 (3 execs)
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-todo
+
+libpython3.10.so.1.0 (3 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/gdb
+-> /usr/bin/vtkpython-9.0
+
+libvtkCommonCore-9.1.so.1 (3 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/vtkProbeOpenGLVersion-9.1
+-> /usr/bin/vtkpython-9.0
+
+libmpi.so.40 (3 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/ompi_info
+-> /usr/bin/vtkpython-9.0
+
+libpwquality.so.1 (3 execs)
+-> /usr/bin/seahorse
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-disks
+
+libepoxy.so.0 (3 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/Xephyr
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libXau.so.6 (3 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/Xephyr
+-> /usr/bin/xauth
+
+libibus-1.0.so.5 (3 execs)
+-> /usr/bin/ibus-daemon
+-> /usr/bin/gnome-control-center
+-> /usr/bin/ibus
+
+libapparmor.so.1 (3 execs)
+-> /usr/bin/systemd
+-> /usr/bin/systemd-analyze
+-> /usr/bin/dbus-daemon
+
+libnma.so.0 (3 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/nm-applet
+-> /usr/bin/nm-connection-editor
+
+libmm-glib.so.0 (3 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/nm-applet
+-> /usr/bin/mmcli
+
+libfontenc.so.1 (3 execs)
+-> /usr/bin/fonttosfnt
+-> /usr/bin/luit
+-> /usr/bin/mkfontscale
+
+libxmlb.so.2 (3 execs)
+-> /usr/bin/fwupdtool
+-> /usr/bin/fwupdmgr
+-> /usr/bin/fwupdagent
+
+libgusb.so.2 (3 execs)
+-> /usr/bin/fwupdtool
+-> /usr/bin/dfu-tool
+-> /usr/bin/simple-scan
+
+libevdocument3.so.4 (3 execs)
+-> /usr/bin/evince-thumbnailer
+-> /usr/bin/evince
+-> /usr/bin/evince-previewer
+
+libxslt.so.1 (3 execs)
+-> /usr/bin/shiboken2
+-> /usr/bin/gnome-help
+-> /usr/bin/yelp
+
+libwebkit2gtk-4.0.so.37 (3 execs)
+-> /usr/bin/gnome-help
+-> /usr/bin/zenity
+-> /usr/bin/yelp
+
+libunity.so.9 (3 execs)
+-> /usr/bin/unity-scope-loader
+-> /usr/bin/nautilus
+-> /usr/bin/shotwell
+
+libjsoncpp.so.25 (3 execs)
+-> /usr/bin/ctest
+-> /usr/bin/cpack
+-> /usr/bin/cmake
+
+libuv.so.1 (3 execs)
+-> /usr/bin/ctest
+-> /usr/bin/cpack
+-> /usr/bin/cmake
+
+librhash.so.0 (3 execs)
+-> /usr/bin/ctest
+-> /usr/bin/cpack
+-> /usr/bin/cmake
+
+libgirepository-1.0.so.1 (3 execs)
+-> /usr/bin/gnome-todo
+-> /usr/bin/gnome-shell
+-> /usr/bin/eog
+
+libmnl.so.0 (3 execs)
+-> /usr/bin/ss
+-> /usr/bin/ip
+-> /usr/bin/rdma
+
+libresolv.so.2 (3 execs)
+-> /usr/bin/nc.openbsd
+-> /usr/bin/nc
+-> /usr/bin/netcat
+
+libpopt.so.0 (3 execs)
+-> /usr/bin/whiptail
+-> /usr/bin/efibootdump
+-> /usr/bin/rsync
+
+libattr.so.1 (3 execs)
+-> /usr/bin/install
+-> /usr/bin/mv
+-> /usr/bin/cp
+
+liblouis.so.20 (3 execs)
+-> /usr/bin/brltty-ctb
+-> /usr/bin/brltty
+-> /usr/bin/file2brl
+
+libmagic.so.1 (3 execs)
+-> /usr/bin/genisoimage
+-> /usr/bin/mkisofs
+-> /usr/bin/file
+
+libgtk-4.so.1 (3 execs)
+-> /usr/bin/gtk4-builder-tool
+-> /usr/bin/gtk4-launch
+-> /usr/bin/gtk4-query-settings
+
+libgjs.so.0 (3 execs)
+-> /usr/bin/gnome-shell
+-> /usr/bin/gjs
+-> /usr/bin/gjs-console
+
+libopencv_imgcodecs.so.4.5d (3 execs)
+-> /usr/bin/opencv_waldboost_detector
+-> /usr/bin/opencv_annotation
+-> /usr/bin/opencv_visualisation
+
+libgstpbutils-1.0.so.0 (3 execs)
+-> /usr/bin/shotwell
+-> /usr/bin/gst-play-1.0
+-> /usr/bin/gst-discoverer-1.0
+
+libICE.so.6 (3 execs)
+-> /usr/bin/xsm
+-> /usr/bin/smproxy
+-> /usr/bin/iceauth
+
+libSM.so.6 (3 execs)
+-> /usr/bin/xsm
+-> /usr/bin/xlogo
+-> /usr/bin/smproxy
+
+libopencv_highgui.so.4.5d (3 execs)
+-> /usr/bin/opencv_interactive-calibration
+-> /usr/bin/opencv_annotation
+-> /usr/bin/opencv_visualisation
+
+libraw1394.so.11 (3 execs)
+-> /usr/bin/dumpiso
+-> /usr/bin/testlibraw
+-> /usr/bin/sendiso
+
+libp11-kit.so.0 (2 execs)
+-> /usr/bin/p11-kit
+-> /usr/bin/trust
+
+libcupsfilters.so.1 (2 execs)
+-> /usr/bin/driverless
+-> /usr/bin/foomatic-rip
+
+libltdl.so.7 (2 execs)
+-> /usr/bin/speech-dispatcher
+-> /usr/bin/pulseaudio
+
+libkrb5.so.3 (2 execs)
+-> /usr/bin/nsupdate
+-> /usr/bin/gnome-control-center
+
+libgcr-ui-3.so.1 (2 execs)
+-> /usr/bin/gcr-viewer
+-> /usr/bin/seahorse
+
+libdconf.so.1 (2 execs)
+-> /usr/bin/dconf
+-> /usr/bin/gnome-terminal.real
+
+libpcre.so.3 (2 execs)
+-> /usr/bin/grep
+-> /usr/bin/cppcheck
+
+libedataserver-1.2.so.26 (2 execs)
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-todo
+
+libedataserverui-1.2.so.3 (2 execs)
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-todo
+
+libecal-2.0.so.1 (2 execs)
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-todo
+
+libical-glib.so.3 (2 execs)
+-> /usr/bin/gnome-calendar
+-> /usr/bin/gnome-todo
+
+libvtkPythonInterpreter-9.1.so.1 (2 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/vtkpython-9.0
+
+libvtkWrappingPythonCore3.10-9.1.so.1 (2 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/vtkpython-9.0
+
+libvtksys-9.1.so.1 (2 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/vtkpython-9.0
+
+libtbb.so.12 (2 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/vtkpython-9.0
+
+libmpi_cxx.so.40 (2 execs)
+-> /usr/bin/pvtkpython
+-> /usr/bin/vtkpython-9.0
+
+libldap-2.5.so.0 (2 execs)
+-> /usr/bin/seahorse
+-> /usr/bin/dirmngr
+
+libpixman-1.so.0 (2 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/Xephyr
+
+libXfont2.so.2 (2 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/Xephyr
+
+libXdmcp.so.6 (2 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/Xephyr
+
+libwayland-client.so.0 (2 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libxcvt.so.0 (2 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/cvt
+
+libxshmfence.so.1 (2 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/Xephyr
+
+libtirpc.so.3 (2 execs)
+-> /usr/bin/Xwayland
+-> /usr/bin/lsof
+
+libenchant-2.so.2 (2 execs)
+-> /usr/bin/enchant-lsmod-2
+-> /usr/bin/enchant-2
+
+libcheese.so.8 (2 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/cheese
+
+libcheese-gtk.so.25 (2 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/cheese
+
+libwhoopsie-preferences.so.0 (2 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/whoopsie-preferences
+
+libgtop-2.0.so.11 (2 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/gnome-system-monitor
+
+libgnome-bluetooth.so.13 (2 execs)
+-> /usr/bin/gnome-control-center
+-> /usr/bin/bluetooth-sendto
+
+libgs.so.9 (2 execs)
+-> /usr/bin/ghostscript
+-> /usr/bin/gs
+
+libQt5Core.so.5 (2 execs)
+-> /usr/bin/shiboken2
+-> /usr/bin/deepin-image-viewer
+
+libyelp.so.0 (2 execs)
+-> /usr/bin/gnome-help
+-> /usr/bin/yelp
+
+libexslt.so.0 (2 execs)
+-> /usr/bin/gnome-help
+-> /usr/bin/yelp
+
+libjavascriptcoregtk-4.0.so.18 (2 execs)
+-> /usr/bin/gnome-help
+-> /usr/bin/yelp
+
+libXdamage.so.1 (2 execs)
+-> /usr/bin/intel-virtual-output
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libelf.so.1 (2 execs)
+-> /usr/bin/ip
+-> /usr/bin/gresource
+
+libgnome-autoar-0.so.0 (2 execs)
+-> /usr/bin/nautilus
+-> /usr/bin/gnome-extensions
+
+libtracker-sparql-3.0.so.0 (2 execs)
+-> /usr/bin/nautilus
+-> /usr/bin/tracker3
+
+libsgutils2-1.46.so.2 (2 execs)
+-> /usr/bin/ipod-time-sync
+-> /usr/bin/ipod-read-sysinfo-extended
+
+libnpth.so.0 (2 execs)
+-> /usr/bin/dirmngr
+-> /usr/bin/gpg-agent
+
+libcap-ng.so.0 (2 execs)
+-> /usr/bin/dbus-daemon
+-> /usr/bin/setpriv
+
+libsane.so.1 (2 execs)
+-> /usr/bin/simple-scan
+-> /usr/bin/scanimage
+
+libisl.so.23 (2 execs)
+-> /usr/bin/lto-dump-11
+-> /usr/bin/x86_64-linux-gnu-lto-dump-11
+
+libxcb-shape.so.0 (2 execs)
+-> /usr/bin/Xephyr
+-> /usr/bin/xwininfo
+
+libxxhash.so.0 (2 execs)
+-> /usr/bin/rsync
+-> /usr/bin/gdb
+
+libfuse3.so.3 (2 execs)
+-> /usr/bin/grub-mount
+-> /usr/bin/snapfuse
+
+libctf-nobfd.so.0 (2 execs)
+-> /usr/bin/x86_64-linux-gnu-readelf
+-> /usr/bin/readelf
+
+libvte-2.91.so.0 (2 execs)
+-> /usr/bin/remmina
+-> /usr/bin/gnome-terminal.real
+
+libgee-0.8.so.2 (2 execs)
+-> /usr/bin/shotwell
+-> /usr/bin/rygel
+
+libexif.so.12 (2 execs)
+-> /usr/bin/shotwell
+-> /usr/bin/deepin-image-viewer
+
+libgd.so.3 (2 execs)
+-> /usr/bin/memusagestat
+-> /usr/bin/diffimg
+
+libcanberra.so.0 (2 execs)
+-> /usr/bin/canberra-gtk-play
+-> /usr/bin/gdm-screenshot
+
+libwhoopsie.so.0 (2 execs)
+-> /usr/bin/whoopsie-preferences
+-> /usr/bin/whoopsie
+
+libe2p.so.2 (2 execs)
+-> /usr/bin/lsattr
+-> /usr/bin/chattr
+
+libcom_err.so.2 (2 execs)
+-> /usr/bin/lsattr
+-> /usr/bin/chattr
+
+libgedit-41.so (2 execs)
+-> /usr/bin/gnome-text-editor
+-> /usr/bin/gedit
+
+libpthread.so.0 (2 execs)
+-> /usr/bin/pigz
+-> /usr/bin/unpigz
+
+libopencv_videoio.so.4.5d (2 execs)
+-> /usr/bin/opencv_interactive-calibration
+-> /usr/bin/opencv_visualisation
+
+libgsttag-1.0.so.0 (2 execs)
+-> /usr/bin/totem-video-thumbnailer
+-> /usr/bin/gst-play-1.0
+
+libtk8.6.so (2 execs)
+-> /usr/bin/wish
+-> /usr/bin/wish8.6
+
+libgvplugin_neato_layout.so.6 (2 execs)
+-> /usr/bin/dot_builtins
+-> /usr/bin/gvpack
+
+libevview3.so.3 (2 execs)
+-> /usr/bin/evince
+-> /usr/bin/evince-previewer
+
+libncurses.so.6 (2 execs)
+-> /usr/bin/slabtop
+-> /usr/bin/mtr
+
+libgstaudio-1.0.so.0 (2 execs)
+-> /usr/bin/gst-play-1.0
+-> /usr/bin/gst-discoverer-1.0
+
+libjansson.so.4 (2 execs)
+-> /usr/bin/mtr
+-> /usr/bin/nm-connection-editor
+
+libjxrglue.so.0 (2 execs)
+-> /usr/bin/JxrDecApp
+-> /usr/bin/JxrEncApp
+
+libpaper.so.1 (1 execs)
+-> /usr/bin/paperconf
+
+libdotconf.so.0 (1 execs)
+-> /usr/bin/speech-dispatcher
+
+libXxf86dga.so.1 (1 execs)
+-> /usr/bin/xdpyinfo
+
+libXcomposite.so.1 (1 execs)
+-> /usr/bin/xdpyinfo
+
+libperl.so.5.34 (1 execs)
+-> /usr/bin/perl5.34-x86_64-linux-gnu
+
+libdazzle-1.0.so.0 (1 execs)
+-> /usr/bin/gnome-calendar
+
+libgweather-3.so.16 (1 execs)
+-> /usr/bin/gnome-calendar
+
+libgeoclue-2.so.0 (1 execs)
+-> /usr/bin/gnome-calendar
+
+libvtkParallelMPI-9.1.so.1 (1 execs)
+-> /usr/bin/pvtkpython
+
+libvtkParallelCore-9.1.so.1 (1 execs)
+-> /usr/bin/pvtkpython
+
+librhythmbox-core.so.10 (1 execs)
+-> /usr/bin/rhythmbox
+
+libgpgme.so.11 (1 execs)
+-> /usr/bin/seahorse
+
+libavahi-glib.so.1 (1 execs)
+-> /usr/bin/seahorse
+
+libgbm.so.1 (1 execs)
+-> /usr/bin/Xwayland
+
+libslirp.so.0 (1 execs)
+-> /usr/bin/slirp4netns
+
+libpcap.so.0.8 (1 execs)
+-> /usr/bin/tcpdump
+
+libaspell.so.15 (1 execs)
+-> /usr/bin/aspell
+
+libsnapd-glib.so.1 (1 execs)
+-> /usr/bin/gnome-control-center
+
+libcolord-gtk.so.1 (1 execs)
+-> /usr/bin/gnome-control-center
+
+libgoa-backend-1.0.so.1 (1 execs)
+-> /usr/bin/gnome-control-center
+
+libsmbclient.so.0 (1 execs)
+-> /usr/bin/gnome-control-center
+
+libaccountsservice.so.0 (1 execs)
+-> /usr/bin/gnome-control-center
+
+libpulse-mainloop-glib.so.0 (1 execs)
+-> /usr/bin/gnome-control-center
+
+libgsound.so.0 (1 execs)
+-> /usr/bin/gnome-control-center
+
+libgdk-x11-2.0.so.0 (1 execs)
+-> /usr/bin/GWCommand
+
+libopencv_dnn.so.4.5d (1 execs)
+-> /usr/bin/opencv_model_diagnostics
+
+libply.so.5 (1 execs)
+-> /usr/bin/plymouth
+
+libjcat.so.1 (1 execs)
+-> /usr/bin/fwupdtool
+
+libunwind-ptrace.so.0 (1 execs)
+-> /usr/bin/strace
+
+libunwind-x86_64.so.8 (1 execs)
+-> /usr/bin/strace
+
+libclang-14.so.13 (1 execs)
+-> /usr/bin/shiboken2
+
+libpeas-1.0.so.0 (1 execs)
+-> /usr/bin/gnome-todo
+
+librest-0.7.so.0 (1 execs)
+-> /usr/bin/gnome-todo
+
+libXss.so.1 (1 execs)
+-> /usr/bin/intel-virtual-output
+
+libslang.so.2 (1 execs)
+-> /usr/bin/whiptail
+
+libbpf.so.0 (1 execs)
+-> /usr/bin/ip
+
+libnautilus-extension.so.1 (1 execs)
+-> /usr/bin/nautilus
+
+libdbusmenu-glib.so.4 (1 execs)
+-> /usr/bin/nautilus
+
+libclutter-gtk-1.0.so.0 (1 execs)
+-> /usr/bin/cheese
+
+libclutter-1.0.so.0 (1 execs)
+-> /usr/bin/cheese
+
+libformw.so.6 (1 execs)
+-> /usr/bin/alsamixer
+
+libmenuw.so.6 (1 execs)
+-> /usr/bin/alsamixer
+
+libpanelw.so.6 (1 execs)
+-> /usr/bin/alsamixer
+
+libappstream.so.4 (1 execs)
+-> /usr/bin/appstreamcli
+
+liblpsolve55.so (1 execs)
+-> /usr/bin/lp_solve
+
+libwebp.so.7 (1 execs)
+-> /usr/bin/simple-scan
+
+libwebpmux.so.3 (1 execs)
+-> /usr/bin/simple-scan
+
+libXv.so.1 (1 execs)
+-> /usr/bin/xvinfo
+
+libtasn1.so.6 (1 execs)
+-> /usr/bin/trust
+
+libunwind.so.8 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-render-util.so.0 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-render.so.0 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-util.so.1 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-image.so.0 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-icccm.so.4 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-shm.so.0 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-keysyms.so.1 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-randr.so.0 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-xkb.so.1 (1 execs)
+-> /usr/bin/Xephyr
+
+libxcb-xv.so.0 (1 execs)
+-> /usr/bin/Xephyr
+
+libtotem.so.0 (1 execs)
+-> /usr/bin/totem
+
+libgnome-shell.so (1 execs)
+-> /usr/bin/gnome-shell
+
+libatk-bridge-2.0.so.0 (1 execs)
+-> /usr/bin/gnome-shell
+
+libmutter-clutter-10.so.0 (1 execs)
+-> /usr/bin/gnome-shell
+
+libmutter-cogl-pango-10.so.0 (1 execs)
+-> /usr/bin/gnome-shell
+
+libmutter-10.so.0 (1 execs)
+-> /usr/bin/gnome-shell
+
+libfftw3f.so.3 (1 execs)
+-> /usr/bin/alsabat
+
+libminiupnpc.so.17 (1 execs)
+-> /usr/bin/transmission-gtk
+
+libnatpmp.so.1 (1 execs)
+-> /usr/bin/transmission-gtk
+
+libevent-2.1.so.7 (1 execs)
+-> /usr/bin/transmission-gtk
+
+libssh.so.4 (1 execs)
+-> /usr/bin/remmina
+
+libavahi-ui-gtk3.so.0 (1 execs)
+-> /usr/bin/remmina
+
+libsodium.so.23 (1 execs)
+-> /usr/bin/remmina
+
+libz3.so.4 (1 execs)
+-> /usr/bin/cppcheck
+
+libtinyxml2.so.9 (1 execs)
+-> /usr/bin/cppcheck
+
+libkeyutils.so.1 (1 execs)
+-> /usr/bin/mokutil
+
+libcolordprivate.so.2 (1 execs)
+-> /usr/bin/cd-create-profile
+
+libopencv_xobjdetect.so.4.5d (1 execs)
+-> /usr/bin/opencv_waldboost_detector
+
+libshotwell-plugin-dev-1.0.so.0 (1 execs)
+-> /usr/bin/shotwell
+
+libgphoto2.so.6 (1 execs)
+-> /usr/bin/shotwell
+
+libgphoto2_port.so.12 (1 execs)
+-> /usr/bin/shotwell
+
+libgexiv2.so.2 (1 execs)
+-> /usr/bin/shotwell
+
+libraw.so.20 (1 execs)
+-> /usr/bin/shotwell
+
+libstemmer.so.0d (1 execs)
+-> /usr/bin/tracker3
+
+libdb-5.3.so (1 execs)
+-> /usr/bin/apt-ftparchive
+
+libvtkRenderingOpenGL2-9.1.so.1 (1 execs)
+-> /usr/bin/vtkProbeOpenGLVersion-9.1
+
+libvtkRenderingCore-9.1.so.1 (1 execs)
+-> /usr/bin/vtkProbeOpenGLVersion-9.1
+
+liboshmem.so.40 (1 execs)
+-> /usr/bin/oshmem_info
+
+libgtksourceview-4.so.0 (1 execs)
+-> /usr/bin/gnome-calculator
+
+libopencv_aruco.so.4.5d (1 execs)
+-> /usr/bin/opencv_interactive-calibration
+
+libopencv_calib3d.so.4.5d (1 execs)
+-> /usr/bin/opencv_interactive-calibration
+
+libopencv_features2d.so.4.5d (1 execs)
+-> /usr/bin/opencv_interactive-calibration
+
+libeog.so (1 execs)
+-> /usr/bin/eog
+
+libgpod.so.4 (1 execs)
+-> /usr/bin/ipod-read-sysinfo-extended
+
+libimobiledevice-1.0.so.6 (1 execs)
+-> /usr/bin/ipod-read-sysinfo-extended
+
+libplist-2.0.so.3 (1 execs)
+-> /usr/bin/ipod-read-sysinfo-extended
+
+libtotem-plparser.so.18 (1 execs)
+-> /usr/bin/totem-video-thumbnailer
+
+libcryptsetup.so.12 (1 execs)
+-> /usr/bin/systemd-cryptenroll
+
+librygel-core-2.6.so.2 (1 execs)
+-> /usr/bin/rygel
+
+libgupnp-1.2.so.1 (1 execs)
+-> /usr/bin/rygel
+
+libgssdp-1.2.so.0 (1 execs)
+-> /usr/bin/rygel
+
+libuchardet.so.0 (1 execs)
+-> /usr/bin/preconv
+
+libgvplugin_dot_layout.so.6 (1 execs)
+-> /usr/bin/dot_builtins
+
+libgvplugin_core.so.6 (1 execs)
+-> /usr/bin/dot_builtins
+
+libgvplugin_gd.so.6 (1 execs)
+-> /usr/bin/dot_builtins
+
+libgvplugin_pango.so.6 (1 execs)
+-> /usr/bin/dot_builtins
+
+libgvplugin_webp.so.6 (1 execs)
+-> /usr/bin/dot_builtins
+
+libann.so.0 (1 execs)
+-> /usr/bin/mingle
+
+libdtkwidget.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libdtkgui.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libdtkcore.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libgio-qt.so.0 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libudisks2-qt5.so.0 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libfreeimage.so.3 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libQt5DBus.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libQt5PrintSupport.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libQt5Svg.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libQt5Widgets.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libQt5Gui.so.5 (1 execs)
+-> /usr/bin/deepin-image-viewer
+
+libpsl.so.5 (1 execs)
+-> /usr/bin/wget
+
+libatopology.so.2 (1 execs)
+-> /usr/bin/alsatplg
+
+libxklavier.so.16 (1 execs)
+-> /usr/bin/gkbd-keyboard-display
+
+libgnomekbdui.so.8 (1 execs)
+-> /usr/bin/gkbd-keyboard-display
+
+libgvpr.so.2 (1 execs)
+-> /usr/bin/gvpr
+
+libsigsegv.so.2 (1 execs)
+-> /usr/bin/m4
+
+libgstvideo-1.0.so.0 (1 execs)
+-> /usr/bin/gst-play-1.0
+
+libieee1284.so.3 (1 execs)
+-> /usr/bin/sane-find-scanner
+
+libinih.so.1 (1 execs)
+-> /usr/bin/gamemoded
+
+libbabeltrace.so.1 (1 execs)
+-> /usr/bin/gdb
+
+libbabeltrace-ctf.so.1 (1 execs)
+-> /usr/bin/gdb
+
+libipt.so.2 (1 execs)
+-> /usr/bin/gdb
+
+libsource-highlight.so.4 (1 execs)
+-> /usr/bin/gdb
+
+libdebuginfod.so.1 (1 execs)
+-> /usr/bin/gdb
+
+libsamplerate.so.0 (1 execs)
+-> /usr/bin/alsaloop
+
+libpcre2-32.so.0 (1 execs)
+-> /usr/bin/brltty
+
+libbluetooth.so.3 (1 execs)
+-> /usr/bin/brltty
+
+libgpm.so.2 (1 execs)
+-> /usr/bin/brltty
+
+libfribidi.so.0 (1 execs)
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libgraphene-1.0.so.0 (1 execs)
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libpangoft2-1.0.so.0 (1 execs)
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libxkbcommon.so.0 (1 execs)
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libwayland-egl.so.1 (1 execs)
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libcairo-script-interpreter.so.2 (1 execs)
+-> /usr/bin/gtk4-encode-symbolic-svg
+
+libpulsecore-15.99.so (1 execs)
+-> /usr/bin/pulseaudio
+
+libspeechd.so.2 (1 execs)
+-> /usr/bin/spd-say
+
+libijs-0.35.so (1 execs)
+-> /usr/bin/ijs_pxljr
+
+libicuio.so.70 (1 execs)
+-> /usr/bin/derb
+
+liblouisutdml.so.9 (1 execs)
+-> /usr/bin/file2brl
+
+libgtkmm-3.0.so.1 (1 execs)
+-> /usr/bin/gnome-system-monitor
+
+libgdkmm-3.0.so.1 (1 execs)
+-> /usr/bin/gnome-system-monitor
+
+libgiomm-2.4.so.1 (1 execs)
+-> /usr/bin/gnome-system-monitor
+
+libglibmm-2.4.so.1 (1 execs)
+-> /usr/bin/gnome-system-monitor
+
+libsigc-2.0.so.0 (1 execs)
+-> /usr/bin/gnome-system-monitor
+
+librsvg-2.so.2 (1 execs)
+-> /usr/bin/gnome-system-monitor
+
+libip4tc.so.2 (1 execs)
+-> /usr/bin/iptables-xml
+
+libip6tc.so.2 (1 execs)
+-> /usr/bin/iptables-xml
+
+libxtables.so.12 (1 execs)
+-> /usr/bin/iptables-xml
+
+libdeja.so (1 execs)
+-> /usr/bin/deja-dup
+
