@@ -1,0 +1,13 @@
+make
+gcc kernel_stack.c -o kernel_stack
+sudo insmod int_stack.ko
+sudo ./kernel_stack set-size 3
+sudo ./kernel_stack push 1
+sudo ./kernel_stack push 2
+sudo ./kernel_stack push 3
+sudo ./kernel_stack push 4    # ERROR: stack is full
+sudo ./kernel_stack pop       # 3
+sudo ./kernel_stack pop       # 2
+sudo ./kernel_stack pop       # 1
+sudo ./kernel_stack pop       # NULL
+sudo rmmod int_stack
